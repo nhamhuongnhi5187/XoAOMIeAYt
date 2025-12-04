@@ -1,0 +1,30 @@
+```python
+import random
+
+# Generate a random list of 10 numbers between 1 and 100
+random_numbers = [random.randint(1, 100) for _ in range(10)]
+print(random_numbers)
+
+# Shuffle the list
+random.shuffle(random_numbers)
+print(random_numbers)
+
+# Sort the list in ascending order
+random_numbers.sort()
+print(random_numbers)
+
+# Print the sum of the list
+print(sum(random_numbers))
+
+# Check if the list contains a number divisible by 5
+divisible_by_5 = any(num % 5 == 0 for num in random_numbers)
+print(divisible_by_5)
+
+# Find the maximum number in the list
+max_num = max(random_numbers)
+print(max_num)
+
+# Find the index of the maximum number
+max_index = random_numbers.index(max_num)
+print(max_index)
+```
